@@ -1,4 +1,4 @@
-# MSTCB — Microsoft Teams Coffee Break
+# MSTCB - Microsoft Teams Coffee Break
 
 MSTCB osserva localmente il testo che Teams rende accessibile nell'interfaccia, cerca parole legate al caffè in più lingue e, quando ne trova una, apre un URL YouTube nel browser predefinito del sistema.
 
@@ -122,3 +122,11 @@ Non registrare o condividere messaggi di altre persone senza averne titolo e sen
 - Se Teams Web cambia interfaccia, alcuni selettori potrebbero non funzionare: la lettura del DOM è best-effort.
 - Su Linux, se AT-SPI non è disponibile nell'ambiente desktop, la sorgente Desktop segnalerà un errore; Teams Web può comunque funzionare da sola.
 - Puoi disabilitare una sorgente impostando il relativo valore (`browser_mode` o `desktop_mode`) a `false`.
+
+## AI
+
+Questo progetto è stato generato con l'aiuto dell'intelligenza artificiale.
+
+## Licensa
+
+Per la licenza fare riferimento a [MIT License](LICENSE).
