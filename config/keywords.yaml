@@ -1,0 +1,53 @@
+# Expressions are normalized for case and Latin accents.
+# Native scripts are matched directly.
+keywords:
+  - caffè
+  - caffe
+  - caffetteria
+  - caffeina
+  - cappuccino
+  - espresso
+  - macchiato
+  - ristretto
+  - moka
+  - caffelatte
+  - caffè latte
+  - caffè freddo
+  - decaffeinato
+  - coffee
+  - coffee shop
+  - coffeehouse
+  - café
+  - cafe
+  - latte
+  - flat white
+  - cold brew
+  - iced coffee
+  - mocha
+  - café au lait
+  - petit café
+  - café crème
+  - kaffee
+  - kaffeehaus
+  - kaffeepause
+  - café con leche
+  - cafecito
+  - cafetería
+  - cafezinho
+  - café da manhã
+  - koffie
+  - kaffi
+  - kaffe
+  - kahve
+  - türk kahvesi
+  - kofe
+  - kafes
+  - qahwa
+  - gahwa
+  - ко́фе
+  - кофе
+  - καφές
+  - قهوة
+  - 咖啡
+  - コーヒー
+  - 커피

@@ -1,0 +1,11 @@
+# MSTCB - Microsoft Teams Coffee Break
+video_url: "https://www.youtube.com/watch?v=3pzuOXFzSYs"
+poll_seconds: 4
+browser_mode: true
+# Starts a separate Chromium profile managed by Playwright. Sign in to Teams there once.
+# This is NOT the same session as your already-open default browser.
+open_teams_web_automatically: true
+desktop_mode: true
+# Prevent old, already-visible messages from triggering on startup.
+ignore_existing_on_first_run: true
+cooldown_seconds: 20
